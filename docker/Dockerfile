@@ -8,7 +8,7 @@
 #
 # /data holds ig-publish.toml or ig-publish.json, the manifest, the schedule, media/ and state/.
 # The base image is pinned by digest (python:3.12-slim); Dependabot proposes updates.
-FROM python:3.12-slim@sha256:dddfd7e07f9d15aeeca61529320492139d21cac7f0070c00609243e51e4e0016
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 ARG DEBIAN_FRONTEND=noninteractive
 RUN apt-get update \
